@@ -38,7 +38,7 @@ The Drones shall
 - Python
 - Robot Framework (API)
 - FastAPI/Flask/Pyramid/.. ?
-- RabbitMQ ?
+- RabbitMQ? Redis?
 - Docker
 - Kubernetes
 
