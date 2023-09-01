@@ -13,6 +13,11 @@ How shall the Hive and Drones communicate?
 - Message Queues (like RabbitMQ) ?
 - REST API ?
 
+How to distribute Test Ware (Test Suites, Test Cases, Resource Files, Python Files, Test Data, other data files) from Hive to Drones?
+- Shall we assume it's in a repo that shall be cloned at beginning of execution?
+- Shall it be zipped and send?
+- We could use the json serialization for test suites/test cases/keywords but what about the other things?
+
 How shall the results be provided/returned?
 
 # User Stories
@@ -20,6 +25,15 @@ How shall the results be provided/returned?
 # Architecture
 
 There is the "Hive" and the "Drones".
+
+Hive components  
+- Distributor
+- Coordinator
+- Collector
+
+Drone components
+- Executor
+
 The Hive shall
 - process the initial the test job
 - serve/merging the test results after execution
