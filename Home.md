@@ -117,7 +117,7 @@ The Drones shall
 | not additional 3rd party software that must be configured, i.e. no installation of Camunda engine or rabbitmq server | Markus   |      | :white_check_mark: |      |      |
 | os independent                                                                                                                                    | Markus, Many |      |  :white_check_mark:  |      |      |
 | distributed execution, aggregated result                                                                                                          | Markus   |      |  :one: |      |      |
-| infrastructure independent should run on k8s, nomad, locally, vm and everything I cannot imagine                                                  | Markus   |      |  :white_check_mark: |      |      |
+| infrastructure independent should run on k8s, nomad, locally, vm and everything I cannot imagine                                                  | Markus, Many   |      |  :white_check_mark: |      |      |
 | api for monitoring status? i want to now the status of test runs, status of worker (how many connected, what capabilities are covered by workers) | Markus   |      |  :one: |      |      |
 | Distributing Tests to multiple Pods/Containers/Nodes shall be easy                                                                                | Many     |      |  :one: |      |      |
 | Test Results after a Test Run shall be merged collected                                                                                           | Many     |      |  :white_check_mark: |      |      |
@@ -125,7 +125,6 @@ The Drones shall
 | Test Execution shall be scalable                                                                                                                  | Many     |      |  :two: |      |      |
 | Dependencies for Test Execution shall be provided to executor                                                                                     | Many     |      |  :question:   |      |      |
 | Python Libraries and other resources shall be packaged and sent for execution                                                                     | Many     |      |  :question:   |      |      |
-| Execution shall support distribution to K8s Pods, Containers, ec2 instances, local execution                                                      | Many     |      |  :question:   |      |      |
 | It shall be possible to handle dependencies between test cases                                                                                    | Many     |      | :three: |      |      |
 | It shall support DataDriver                                                                                                                       | Many     |      | :two: |      |      |
 | Possibility to use Listeners, PreRunModifiers, etc.                                                                                               | Many     |      | :white_check_mark: |      |      |
