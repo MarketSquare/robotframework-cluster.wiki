@@ -60,6 +60,16 @@ The Drones shall
 
 # Requirements
 
+## René
+- Parallelization of tests
+- Possible Distribution of tests on multiple machines
+- Local parallelization of tests on one machine
+- Faster than Pabot on one machine
+- Easy installable and usable (pip install and go)
+- "Workers" can define capabilities (e.g. browser) and tags
+
+
+
 ## Markus
 - pythonic
 - easy to install - `pip install robotframework-cluster` and maybe plugins, but not additional 3rd party software that must be configured
