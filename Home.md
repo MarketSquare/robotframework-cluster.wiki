@@ -106,7 +106,7 @@ The Drones shall
 
 | Requirement                                                                                                                                       | Reporter | Many | Markus | Nils | René |
 |---------------------------------------------------------------------------------------------------------------------------------------------------|----------|------|--------|------|------|
-| Parallelization of suite| Markus   |      | :white_check_mark: |      |      |
+| Parallelization of suite | Markus   |      | :white_check_mark: |      |      |
 | Parallelization of tests                                                                                                                          | René     |      | :two:  |      |      |
 | Possible Distribution of tests on multiple machines                                                                                               | René     |      | :two:  |      |      |
 | Local parallelization of tests on one machine                                                                                                     | René     |      | :one:  |      |      |
@@ -114,7 +114,7 @@ The Drones shall
 | Easy installable and usable (pip install and go)                                                                                                  | René, Makrus     |      | :white_check_mark:  |      |      |
 | "Workers" can define capabilities (e.g. browser) and tags                                                                                         | René     |      | :question:  |      |      |
 | pythonic                                                                                                                                          | Markus   |      |  :white_check_mark: |      |      |
-| not additional 3rd party software that must be configured | Markus   |      | :white_check_mark: |      |      |
+| not additional 3rd party software that must be configured, i.e. no installation of Camunda engine or rabbitmq server | Markus   |      | :white_check_mark: |      |      |
 | os independent                                                                                                                                    | Markus, Many |      |  :white_check_mark:  |      |      |
 | distributed execution, aggregated result                                                                                                          | Markus   |      |  :one: |      |      |
 | infrastructure independent should run on k8s, nomad, locally, vm and everything I cannot imagine                                                  | Markus   |      |  :white_check_mark: |      |      |
