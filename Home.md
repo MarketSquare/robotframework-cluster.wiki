@@ -63,6 +63,7 @@ The Drones shall
 ## Markus
 - pythonic
 - easy to install - `pip install robotframework-cluster` and maybe plugins, but not additional 3rd party software that must be configured
+- os independent
 - distributed execution, aggregated result
-- environment independent - should run on k8s, nomad, locally, vm and everything I cannot imagine
+- infrastructure independent - should run on k8s, nomad, locally, vm and everything I cannot imagine
 - api for monitoring status? i want to now the status of test runs, status of worker (how many connected, what capabilities are covered by workers)
