@@ -67,3 +67,18 @@ The Drones shall
 - distributed execution, aggregated result
 - infrastructure independent - should run on k8s, nomad, locally, vm and everything I cannot imagine
 - api for monitoring status? i want to now the status of test runs, status of worker (how many connected, what capabilities are covered by workers)
+
+## Many
+- Distributing Tests to multiple Pods/Containers/Nodes shall be easy
+- Test Results after a Test Run shall be merged collected
+- Distributed Test Execution shall be much faster than single Test Execution
+- Test Execution shall be scalable
+- Dependencies for Test Execution shall be provided to executor
+- Python Libraries and other resources shall be packaged and sent for execution
+- Execution shall support distribution to K8s Pods, Containers, ec2 instances, local execution
+- It shall be possible to handle dependencies between test cases
+- It shall support DataDriver
+- Possibility to use Listeners, PreRunModifiers, etc.
+- It shall be possible to use al Robot Framework Command Line Options
+- Support Windows, Linux, MacOs
+- Fire and Forget (no communication between Executor and Distributor)
