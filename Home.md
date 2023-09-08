@@ -91,4 +91,4 @@ The Drones shall
 - Possibility to use Listeners, PreRunModifiers, etc.
 - It shall be possible to use al Robot Framework Command Line Options
 - Support Windows, Linux, MacOs
-- Fire and Forget (no communication between Executor and Distributor)
+- Fire and Forget (minimal communication between Executor and Distributor)
