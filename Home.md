@@ -130,4 +130,4 @@ The Drones shall
 | Possibility to use Listeners, PreRunModifiers, etc.                                                                                               | Many     |      | :white_check_mark: |      |      |
 | It shall be possible to use al Robot Framework Command Line Options                                                                               | Many     |      | :question: |      |      |
 | Fire and Forget (minimal communication between Executor and Distributor)                                                                          | Many     |      | :question: |      |      |
-| Solution shall support CI systems like GitLab, Jenkins, GitHub Actions, Azure DevOps                                                              | Many     |      | :one: |      |      |
+| Solution shall be compatible with CI systems like GitLab, Jenkins, GitHub Actions, Azure DevOps                                                              | Many     |      | :white_check_mark: |      |      |
