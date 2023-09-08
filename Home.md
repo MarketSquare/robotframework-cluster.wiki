@@ -101,26 +101,25 @@ The Drones shall
 | Parallelization of tests                                                                                                                          | René     |      |        |      |      |
 | Possible Distribution of tests on multiple machines                                                                                               | René     |      |        |      |      |
 | Local parallelization of tests on one machine                                                                                                     | René     |      |        |      |      |
-| Faster than Pabot on one machine                                                                                                                  | René     |      |        |      |      |
-| Easy installable and usable (pip install and go)                                                                                                  | René     |      |        |      |      |
-| "Workers" can define capabilities (e.g. browser) and tags                                                                                         | René     |      |        |      |      |
-| pythonic                                                                                                                                          | Markus   |      |        |      |      |
-| easy to install `pip install robotframework-cluster` and maybe plugins, but not additional 3rd party software that must be configured             | Markus   |      |        |      |      |
-| os independent                                                                                                                                    | Markus   |      |        |      |      |
-| distributed execution, aggregated result                                                                                                          | Markus   |      |        |      |      |
-| infrastructure independent should run on k8s, nomad, locally, vm and everything I cannot imagine                                                  | Markus   |      |        |      |      |
-| api for monitoring status? i want to now the status of test runs, status of worker (how many connected, what capabilities are covered by workers) | Markus   |      |        |      |      |
-| Distributing Tests to multiple Pods/Containers/Nodes shall be easy                                                                                | Many     |      |        |      |      |
-| Test Results after a Test Run shall be merged collected                                                                                           | Many     |      |        |      |      |
-| Distributed Test Execution shall be much faster than single Test Execution                                                                        | Many     |      |        |      |      |
-| Test Execution shall be scalable                                                                                                                  | Many     |      |        |      |      |
-| Dependencies for Test Execution shall be provided to executor                                                                                     | Many     |      |        |      |      |
-| Python Libraries and other resources shall be packaged and sent for execution                                                                     | Many     |      |        |      |      |
-| Execution shall support distribution to K8s Pods, Containers, ec2 instances, local execution                                                      | Many     |      |        |      |      |
-| It shall be possible to handle dependencies between test cases                                                                                    | Many     |      |        |      |      |
-| It shall support DataDriver                                                                                                                       | Many     |      |        |      |      |
-| Possibility to use Listeners, PreRunModifiers, etc.                                                                                               | Many     |      |        |      |      |
-| It shall be possible to use al Robot Framework Command Line Options                                                                               | Many     |      |        |      |      |
-| Support Windows, Linux, MacOs                                                                                                                     | Many     |      |        |      |      |
-| Fire and Forget (minimal communication between Executor and Distributor)                                                                          | Many     |      |        |      |      |
-| Solution shall support CI systems like GitLab, Jenkins, GitHub Actions, Azure DevOps                                                              | Many     |      |        |      |      |
+| Faster than Pabot on one machine                                                                                                                  | René     |      | :two:  |      |      |
+| Easy installable and usable (pip install and go)                                                                                                  | René, Makrus     |      | :white_check_mark:  |      |      |
+| "Workers" can define capabilities (e.g. browser) and tags                                                                                         | René     |      | :question:  |      |      |
+| pythonic                                                                                                                                          | Markus   |      |  :white_check_mark: |      |      |
+| not additional 3rd party software that must be configured | Markus   |      | :white_check_mark: |      |      |
+| os independent                                                                                                                                    | Markus, Many |      |  :white_check_mark:  |      |      |
+| distributed execution, aggregated result                                                                                                          | Markus   |      |  :one: |      |      |
+| infrastructure independent should run on k8s, nomad, locally, vm and everything I cannot imagine                                                  | Markus   |      |  :white_check_mark: |      |      |
+| api for monitoring status? i want to now the status of test runs, status of worker (how many connected, what capabilities are covered by workers) | Markus   |      |  :one: |      |      |
+| Distributing Tests to multiple Pods/Containers/Nodes shall be easy                                                                                | Many     |      |  :one: |      |      |
+| Test Results after a Test Run shall be merged collected                                                                                           | Many     |      |  :white_check_mark: |      |      |
+| Distributed Test Execution shall be much faster than single Test Execution                                                                        | Many     |      |  :one: |      |      |
+| Test Execution shall be scalable                                                                                                                  | Many     |      |  :two: |      |      |
+| Dependencies for Test Execution shall be provided to executor                                                                                     | Many     |      |  :question:   |      |      |
+| Python Libraries and other resources shall be packaged and sent for execution                                                                     | Many     |      |  :question:   |      |      |
+| Execution shall support distribution to K8s Pods, Containers, ec2 instances, local execution                                                      | Many     |      |  :question:   |      |      |
+| It shall be possible to handle dependencies between test cases                                                                                    | Many     |      | :three: |      |      |
+| It shall support DataDriver                                                                                                                       | Many     |      | :two: |      |      |
+| Possibility to use Listeners, PreRunModifiers, etc.                                                                                               | Many     |      | :white_check_mark: |      |      |
+| It shall be possible to use al Robot Framework Command Line Options                                                                               | Many     |      | :question: |      |      |
+| Fire and Forget (minimal communication between Executor and Distributor)                                                                          | Many     |      | :question: |      |      |
+| Solution shall support CI systems like GitLab, Jenkins, GitHub Actions, Azure DevOps                                                              | Many     |      | :one: |      |      |
