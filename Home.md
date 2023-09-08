@@ -94,6 +94,8 @@ The Drones shall
 - Fire and Forget (minimal communication between Executor and Distributor)
 - Solution shall support CI systems like GitLab, Jenkins, GitHub Actions, Azure DevOps
 
+
+## Vote for MVP
 | Requirement                                                                                                                                       | Reporter | Many | Markus | Nils | René |
 |---------------------------------------------------------------------------------------------------------------------------------------------------|----------|------|--------|------|------|
 | Parallelization of tests                                                                                                                          | René     |      |        |      |      |
