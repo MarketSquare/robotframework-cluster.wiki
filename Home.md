@@ -96,10 +96,17 @@ The Drones shall
 
 
 ## Vote for MVP
+
+| Legend | Meaning |
+| ------ | ------- |
+| :white_check_mark: | Pre-MVP, must be in from the start |
+| :one: | MVP material, should be included in the 1st MVP |
+| :two: | for 2nd iteration |
+| :question: | Uncertainty, i.e. is this a requirement or a solution? May require rephrasing in to a requirement |
+
 | Requirement                                                                                                                                       | Reporter | Many | Markus | Nils | René |
 |---------------------------------------------------------------------------------------------------------------------------------------------------|----------|------|--------|------|------|
-| Parallelization of suite
-| Markus   |      | :white_check_mark: |      |      |
+| Parallelization of suite| Markus   |      | :white_check_mark: |      |      |
 | Parallelization of tests                                                                                                                          | René     |      | :two:  |      |      |
 | Possible Distribution of tests on multiple machines                                                                                               | René     |      | :two:  |      |      |
 | Local parallelization of tests on one machine                                                                                                     | René     |      | :one:  |      |      |
