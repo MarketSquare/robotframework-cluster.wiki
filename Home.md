@@ -92,3 +92,4 @@ The Drones shall
 - It shall be possible to use al Robot Framework Command Line Options
 - Support Windows, Linux, MacOs
 - Fire and Forget (minimal communication between Executor and Distributor)
+- Solution shall support CI systems like GitLab, Jenkins, GitHub Actions, Azure DevOps
