@@ -98,9 +98,11 @@ The Drones shall
 ## Vote for MVP
 | Requirement                                                                                                                                       | Reporter | Many | Markus | Nils | René |
 |---------------------------------------------------------------------------------------------------------------------------------------------------|----------|------|--------|------|------|
-| Parallelization of tests                                                                                                                          | René     |      |        |      |      |
-| Possible Distribution of tests on multiple machines                                                                                               | René     |      |        |      |      |
-| Local parallelization of tests on one machine                                                                                                     | René     |      |        |      |      |
+| Parallelization of suite
+| Markus   |      | :white_check_mark: |      |      |
+| Parallelization of tests                                                                                                                          | René     |      | :two:  |      |      |
+| Possible Distribution of tests on multiple machines                                                                                               | René     |      | :two:  |      |      |
+| Local parallelization of tests on one machine                                                                                                     | René     |      | :one:  |      |      |
 | Faster than Pabot on one machine                                                                                                                  | René     |      | :two:  |      |      |
 | Easy installable and usable (pip install and go)                                                                                                  | René, Makrus     |      | :white_check_mark:  |      |      |
 | "Workers" can define capabilities (e.g. browser) and tags                                                                                         | René     |      | :question:  |      |      |
