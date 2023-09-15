@@ -113,6 +113,7 @@ The Drones shall
 
 | Requirement                                                                                                                                       | Reporter     | Many               | Markus             | Nils               | René |
 | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------------------ | ------------------ | ------------------ | ---- |
+| Well written documentation                                                                                                                          | All       | :white_check_mark: | :white_check_mark: | :white_check_mark: |      |
 | Parallelization of suite                                                                                                                          | Markus       | :white_check_mark: | :white_check_mark: | :white_check_mark: |      |
 | Parallelization of tests                                                                                                                          | René         | :white_check_mark: | :two:              |                    |      |
 | Possible Distribution of tests on multiple machines                                                                                               | René, Many, Markus         |                    | :two:              | :white_check_mark: |      |
